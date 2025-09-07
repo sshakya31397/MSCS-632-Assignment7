@@ -1,0 +1,6 @@
+{
+  "name": "stats-ocaml",
+  "version": "0.1.1",
+  "esy": { "build": "true" },
+  "dependencies": { "ocaml": "4.14.0" }
+}

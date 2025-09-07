@@ -1,0 +1,111 @@
+# Command environment
+
+#
+# Built-in
+#
+export ESY__ROOT_PACKAGE_CONFIG_PATH="C:\Users\sauha\OneDrive\Desktop\Assignment 4\Advanced Programming Language\Assignment 7\esy.json"
+export PROGRAMFILES(X86)='C:/Program Files (x86)'
+export PROGRAMFILES='C:/Program Files'
+export OS='Windows_NT'
+export ALLUSERSPROFILE='C:/ProgramData'
+export VSCODE_GIT_ASKPASS_MAIN='c:/Users/sauha/AppData/Local/Programs/Microsoft VS Code/resources/app/extensions/git/dist/askpass-main.js'
+export Z_LIB_PATH='C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/lib'
+export PSMODULEPATH='C:/Users/sauha/OneDrive/Documents/WindowsPowerShell/Modules;C:/Program Files/WindowsPowerShell/Modules;C:/Windows/system32/WindowsPowerShell/v1.0/Modules'
+export DRIVERDATA='C:/Windows/System32/Drivers/DriverData'
+export SYSTEMROOT='C:/Windows'
+export LDFLAGS='-LC:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/lib -lz '
+export COMPUTERNAME='XLAYERGAMING'
+export PROCESSOR_ARCHITECTURE='AMD64'
+export USERDOMAIN='XLAYERGAMING'
+export PROGRAMDATA='C:/ProgramData'
+export GIT_ASKPASS='c:/Users/sauha/AppData/Local/Programs/Microsoft VS Code/resources/app/extensions/git/dist/askpass.sh'
+export PATHEXT='.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+export SESSIONNAME='Console'
+export _='C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_nightly__s__esy-6e018ca6/bin/esy.exe'
+export VSCODE_INJECTION='1'
+export APPDATA='C:/Users/sauha/AppData/Roaming'
+export BUNDLED_DEBUGPY_PATH='c:/Users/sauha/.vscode/extensions/ms-python.debugpy-2025.10.0-win32-x64/bundled/libs/debugpy'
+export PUBLIC='C:/Users/Public'
+export WINDIR='C:/Windows'
+export HOMEDRIVE='C:'
+export CFLAGS='-IC:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/include '
+export COMMONPROGRAMFILES='C:/Program Files/Common Files'
+export VSCODE_GIT_ASKPASS_EXTRA_ARGS=''
+export OCAMLPATH='C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_nightly__s__esy-6e018ca6/lib;C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/lib;'
+export DYLD_LIBRARY_PATH='C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/lib;'
+export ONEDRIVE='C:/Users/sauha/OneDrive'
+export COMMONPROGRAMW6432='C:/Program Files/Common Files'
+export PKG_CONFIG_PATH='C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/lib/pkgconfig;'
+export VSCODE_DEBUGPY_ADAPTER_ENDPOINTS='c:/Users/sauha/.vscode/extensions/ms-python.debugpy-2025.10.0-win32-x64/.noConfigDebugAdapterEndpoints/endpoint-2bf10f8d3b240db4.txt'
+export EFC_11468_1592913036='1'
+export VSCODE_GIT_IPC_HANDLE='pipe/vscode-git-fb054922df-sock'
+export LD_LIBRARY_PATH='C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/lib;'
+export TEMP='C:/Users/sauha/AppData/Local/Temp'
+export ORIGINAL_XDG_CURRENT_DESKTOP='undefined'
+export TERM_PROGRAM='vscode'
+export PROCESSOR_REVISION='b701'
+export MAN_PATH='C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_nightly__s__esy-6e018ca6/man;C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/man;'
+export TERM_PROGRAM_VERSION='1.103.2'
+export COMMONPROGRAMFILES(X86)='C:/Program Files (x86)/Common Files'
+export SYSTEMDRIVE='C:'
+export USERNAME='sauha'
+export COLORTERM='truecolor'
+export VSCODE_GIT_ASKPASS_NODE='C:/Users/sauha/AppData/Local/Programs/Microsoft VS Code/Code.exe'
+export LOGONSERVER='XLAYERGAMING'
+export PROCESSOR_IDENTIFIER='Intel64 Family 6 Model 183 Stepping 1, GenuineIntel'
+export TMP='C:/Users/sauha/AppData/Local/Temp'
+export VBOX_MSI_INSTALL_PATH='C:/Program Files/Oracle/VirtualBox'
+export COMSPEC='C:\Windows\system32\cmd.exe'
+export PROCESSOR_LEVEL='6'
+export LANG='en_US.UTF-8'
+export PYDEVD_DISABLE_FILE_VALIDATION='1'
+export LOCALAPPDATA='C:/Users/sauha/AppData/Local'
+export USERDOMAIN_ROAMINGPROFILE='XLAYERGAMING'
+export GOPATH='C:/Users/sauha/go'
+export CAML_LD_LIBRARY_PATH='C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_nightly__s__esy-6e018ca6/stublibs;C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_nightly__s__esy-6e018ca6/lib/stublibs;C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/stublibs;C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/lib/stublibs;'
+export NUMBER_OF_PROCESSORS='28'
+export CHROME_CRASHPAD_PIPE_NAME='pipe/crashpad_1768_XHKLIPOOYFRQCYQV'
+export HOMEPATH='Users/sauha'
+export USERPROFILE='C:/Users/sauha'
+export PATH='C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_nightly__s__esy-6e018ca6/bin;C:/Users/sauha/AppData/Roaming/npm/node_modules/esy/3/i/esy_zlib-1.3.1000-1731c97c/bin;C:/Program Files/Java/jdk-24/bin;C:/Program Files/Common Files/Oracle/Java/javapath;C:/Windows/system32;C:/Windows;C:/Windows/System32/Wbem;C:/Windows/System32/WindowsPowerShell/v1.0/;C:/Windows/System32/OpenSSH/;C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common;C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR;C:/Program Files/dotnet/;C:/Program Files/Git/cmd;C:/Program Files/nodejs/;C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/;;C:/TDM-GCC-64/bin;C:/Program Files/Go/bin;C:/Users/sauha/.cargo/bin;C:/Users/sauha/AppData/Local/Programs/Python/Python313/Scripts/;C:/Users/sauha/AppData/Local/Programs/Python/Python313/;C:/Users/sauha/AppData/Local/Programs/Python/Launcher/;C:/Users/sauha/AppData/Local/Microsoft/WindowsApps;C:/Users/sauha/AppData/Local/Muse Hub/lib;C:/Users/sauha/AppData/Local/Programs/Microsoft VS Code/bin;D:/Software Engineering/Week 1/flutter/bin;C:/Users/sauha/AppData/Roaming/npm;C:/Users/sauha/.dotnet/tools;C:/Users/sauha/AppData/Local/GitHubDesktop/bin;C:/Users/sauha/go/bin;c:/Users/sauha/.vscode/extensions/ms-python.debugpy-2025.10.0-win32-x64/bundled/scripts/noConfigScripts;/usr/local/bin;/usr/bin;/bin;/usr/sbin;/sbin;C:/Windows/System32'
+export PROGRAMW6432='C:/Program Files'
+export SHELL='/bin/sh'
+export PATH="C:\Users\sauha\OneDrive\Desktop\Assignment 4\Advanced Programming Language\Assignment 7\_esy\default\bin;$PATH"
+export cur__jobs="14"
+export cur__etc="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f/etc"
+export cur__share="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f/share"
+export cur__toplevel="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f/toplevel"
+export cur__stublibs="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f/stublibs"
+export cur__doc="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f/doc"
+export cur__man="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f/man"
+export cur__lib="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f/lib"
+export cur__sbin="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f/sbin"
+export cur__bin="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f/bin"
+export cur__install="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f"
+export cur__target_dir="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/b/stats_ocaml-9d49a24f"
+export cur__original_root="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7"
+export cur__root="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7"
+export cur__dev="true"
+export cur__version="0.1.1"
+export cur__name="stats-ocaml"
+
+#
+# ocaml@4.14.0@d41d8cd9
+#
+export CAML_LD_LIBRARY_PATH="C:/Users/sauha/.esy/4_/i/ocaml-4.14.0-cd77a8d9/lib/ocaml/stublibs;C:/Users/sauha/.esy/4_/i/ocaml-4.14.0-cd77a8d9/lib/ocaml;$CAML_LD_LIBRARY_PATH"
+export OCAMLLIB="C:/Users/sauha/.esy/4_/i/ocaml-4.14.0-cd77a8d9/lib/ocaml"
+export OCAML_TOPLEVEL_PATH="C:/Users/sauha/.esy/4_/i/ocaml-4.14.0-cd77a8d9/lib/ocaml"
+export OCAMLPATH="C:/Users/sauha/.esy/4_/i/ocaml-4.14.0-cd77a8d9/lib;$OCAMLPATH"
+export MAN_PATH="C:/Users/sauha/.esy/4_/i/ocaml-4.14.0-cd77a8d9/man;$MAN_PATH"
+export PATH="C:/Users/sauha/.esy/4_/i/ocaml-4.14.0-cd77a8d9/bin;$PATH"
+
+#
+# Built-in
+#
+export OCAMLFIND_LDCONF="ignore"
+export OCAMLFIND_DESTDIR="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/i/stats_ocaml-9d49a24f/lib"
+export DUNE_BUILD_DIR="C:/Users/sauha/OneDrive/Desktop/Assignment 4/Advanced Programming Language/Assignment 7/_esy/default/store/b/stats_ocaml-9d49a24f"
+export DUNE_STORE_ORIG_SOURCE_DIR="true"
+export SHELL="env -i /bin/bash --norc --noprofile"
+export PATH="$PATH;/usr/local/bin;/usr/bin;/bin;/usr/sbin;/sbin;C:/Windows/System32"
+export SHELL="/bin/sh"
